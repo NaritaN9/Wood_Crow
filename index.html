@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="img/favicon.ico">
+  <title>Wood Crow - Меблі під замовлення від виробника</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=PT+Serif:wght@400;700&family=Ponomar&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-top container">
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Відкрити меню" aria-expanded="false">
+        <span class="burger-lines"><span></span><span></span><span></span></span>
+        <span>Меню</span>
+      </button>
+
+      <a href="#hero" class="logo">Wood Crow</a>
+
+      <div class="header-right">
+        <span id="usdRateBadge" class="rate-badge" title="Актуальний курс НБУ"></span>
+      </div>
+    </div>
+
+    <nav class="categories-nav" id="categoriesNav" aria-label="Категорії меблів">
+      <div class="container nav-scroll">
+        <a href="#catalog" data-nav-cat="Дивани">Дивани</a>
+        <a href="#catalog" data-nav-cat="Ліжка">Ліжка</a>
+        <a href="#catalog" data-nav-cat="Столи">Столи</a>
+        <a href="#catalog" data-nav-cat="Стільці">Стільці</a>
+        <a href="#catalog" data-nav-cat="Крісла">Крісла</a>
+        <a href="#catalog" data-nav-cat="Пуфи">Пуфи</a>
+        <a href="#catalog" data-nav-cat="Тумби, комоди">Тумби, комоди</a>
+        <a href="#catalog" data-nav-cat="Шафи">Шафи, стелажі</a>
+        <a href="#catalog" data-nav-cat="Кухня">Кухні</a>
+        <a href="#catalog" data-nav-cat="Дзеркала">Дзеркала</a>
+        <a href="#catalog" data-nav-cat="Безкаркасні меблі">Безкаркасні меблі</a>
+        <a href="#catalog" data-nav-cat="Садові меблі">Садові меблі</a>
+        <a href="#catalog" data-nav-cat="Для дітей">Для дітей</a>
+        <a href="#catalog" data-nav-cat="Інше">Інше</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero" class="hero-section">
+      <img src="img/hero.jpg" alt="Спальня з меблями з натурального дерева" class="hero-bg">
+      <div class="container hero-overlay">
+        <div class="hero-box">
+          <h1>Меблі під замовлення від виробника</h1>
+        </div>
+        <button type="button" class="btn-order" id="openOrderBtn">Замовлення</button>
+      </div>
+    </section>
+
+    <section id="catalog" class="catalog-section">
+      <div class="container">
+        <h2 class="sr-only">Категорії меблів</h2>
+        <div class="catalog-grid">
+          <article class="cat-card" data-category="Шафи">
+            <img src="img/image1.jpg" alt="Шафи на замовлення">
+            <div class="cat-caption"><span>Шафи</span></div>
+          </article>
+          <article class="cat-card" data-category="Готові шафи">
+            <img src="img/image2.jpg" alt="Готові шафи">
+            <div class="cat-caption"><span>Готові шафи</span></div>
+          </article>
+          <article class="cat-card" data-category="Кухня">
+            <img src="img/image3.jpg" alt="Кухня під замовлення">
+            <div class="cat-caption"><span>Кухня</span></div>
+          </article>
+          <article class="cat-card" data-category="Гардероб">
+            <img src="img/image4.jpg" alt="Гардеробні кімнати">
+            <div class="cat-caption"><span>Гардероб</span></div>
+          </article>
+          <article class="cat-card" data-category="Зона телевізора">
+            <img src="img/7697f7170e2821686c0d2c36adb72886.jpg" alt="Меблі для зони телевізора">
+            <div class="cat-caption"><span>Зона телевізора</span></div>
+          </article>
+          <article class="cat-card" data-category="Ванні кімнати">
+            <img src="img/image5.jpg" alt="Меблі для ванної кімнати">
+            <div class="cat-caption"><span>Ванні кімнати</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="news" class="news-section">
+      <div class="container">
+        <h2 class="section-title">Останні новини</h2>
+        <p class="section-subtitle">
+          Будьте в курсі останніх трендів, порад та ідей у світі дизайну меблів і декору оселі.
+          У нашому блозі ви знайдете рекомендації експертів, джерела натхнення, а також зазирнете
+          за лаштунки нашої майстерності та екологічного виробництва.
+        </p>
+
+        <div class="news-grid" id="newsGrid">
+          <article class="news-card">
+            <img src="img/g-popular.jpg" alt="Тренди дизайну 2026">
+            <h3>Тренди дизайну, за якими варто стежити у 2026 році</h3>
+          </article>
+          <article class="news-card">
+            <img src="img/image6.jpg" alt="Вибір меблів для кухні">
+            <h3>Як вибрати ідеальні меблі для вашої кухні</h3>
+          </article>
+          <article class="news-card">
+            <img src="img/1815.10.1-640x600.png" alt="Меблі під проєкт чи ескіз">
+            <h3>Потрібні меблі на замовлення під проєкт чи ескіз?</h3>
+          </article>
+          <article class="news-card news-extra" hidden>
+            <img src="img/image7.jpg" alt="Організація гардеробної">
+            <h3>Як правильно спланувати наповнення гардеробної кімнати</h3>
+          </article>
+          <article class="news-card news-extra" hidden>
+            <img src="img/spalnya-darband.png" alt="Догляд за масивом дерева">
+            <h3>Догляд за меблями з натурального дерева: 5 простих правил</h3>
+          </article>
+          <article class="news-card news-extra" hidden>
+            <img src="img/b4a565ad6864086738ea1efda3981114.jpg" alt="Освітлення на кухні">
+            <h3>Вбудоване підсвічування для робочої зони кухні</h3>
+          </article>
+        </div>
+
+        <div class="center-action">
+          <button type="button" class="btn-more" id="toggleNewsBtn">Переглянути більше</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="workflow" class="workflow-section">
+      <div class="container">
+        <h2 class="section-title">Схема роботи</h2>
+        <div class="workflow-grid">
+          <div class="step-item">
+            <div class="step-icon-box">
+              <img src="img/sh1.png" alt="Замір і ескіз">
+            </div>
+            <p>Заміряємо і робимо ескіз</p>
+          </div>
+          <div class="step-item">
+            <div class="step-icon-box">
+              <img src="img/sh2.png" alt="Укладання договору">
+            </div>
+            <p>Укладаємо договір</p>
+          </div>
+          <div class="step-item">
+            <div class="step-icon-box">
+              <img src="img/sh3.png" alt="Виробництво">
+            </div>
+            <p>Приступаємо до роботи</p>
+          </div>
+          <div class="step-item">
+            <div class="step-icon-box">
+              <img src="img/sh4.png" alt="Встановлення">
+            </div>
+            <p>Встановлюємо</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-about">
+        <span class="footer-logo">Wood Crow</span>
+        <p>
+          Створюємо красиві та довговічні меблі, що прикрашають ваш житловий простір.
+          Поєднуємо виняткову майстерність, сучасний дизайн та турботу про довкілля.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Сторінки</h3>
+        <ul>
+          <li><a href="#news">Блоги</a></li>
+          <li><a href="#hero">Наші історії</a></li>
+          <li><a href="#workflow">Схема роботи</a></li>
+          <li><a href="#catalog">Каталог меблів</a></li>
+          <li><a href="#news">Новини</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Політика</h3>
+        <ul>
+          <li><a href="#hero">Політика конфіденційності</a></li>
+          <li><a href="#workflow">Умови та положення</a></li>
+          <li><a href="#workflow">Часті запитання (FAQ)</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Контактна інформація</h3>
+        <p class="footer-contact">
+          Адреса:<br>
+          м. Харків, вул. Промислова, 14<br>
+          Україна<br><br>
+          Email:<br>
+          woodcrow.kh@gmail.com<br><br>
+          Підтримка клієнтів:<br>
+          +38 (099) 123-45-67
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="orderModal" hidden>
+    <div class="modal-window" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="modal-close" id="closeModalBtn" aria-label="Закрити вікно">&times;</button>
+      <h2 id="modalTitle">Оформити замовлення</h2>
+      <p class="modal-desc">Залиште контакти, і майстер зв'яжеться з вами для узгодження заміру.</p>
+
+      <form id="orderForm">
+        <div class="form-field">
+          <label for="clientName">Ваше ім'я</label>
+          <input type="text" id="clientName" required placeholder="Владислав">
+        </div>
+        <div class="form-field">
+          <label for="clientPhone">Телефон</label>
+          <input type="tel" id="clientPhone" required placeholder="+380 (XX) XXX-XX-XX">
+        </div>
+        <div class="form-field">
+          <label for="furnitureCategory">Категорія або виріб</label>
+          <input type="text" id="furnitureCategory" placeholder="Наприклад, Кухня">
+        </div>
+        <div class="form-field">
+          <label for="clientComment">Коментар (розміри, побажання)</label>
+          <textarea id="clientComment" rows="3" placeholder="Вкажіть бажаний матеріал або розміри"></textarea>
+        </div>
+        <button type="submit" class="btn-submit">Надіслати заявку</button>
+        <p id="formMessage" class="form-message" role="status"></p>
+      </form>
+
+      <div class="saved-orders">
+        <h3>Останні заявки</h3>
+        <ul id="savedOrdersList"></ul>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
